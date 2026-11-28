@@ -32,3 +32,8 @@ test-results/
 *.sqlite3-shm
 *.sqlite3-journal
 !*.traineddata.gz
+
+# 本项目本地运行产物（演示默认写系统临时目录，这里兜底显式路径）
+/data/
+/.demo-data/
+
